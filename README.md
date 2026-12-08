@@ -47,4 +47,4 @@ libft/          custom C library
 
 ## Author
 
-Made by [machaouk](https://github.com/songul24) and zelgharb as part of the 42 curriculum.
+Made by [machaouk](https://github.com/machaouk) and zelgharb as part of the 42 curriculum.
